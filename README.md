@@ -1,8 +1,10 @@
 # 7code
 
-**A resource-efficient coding harness.**
+**A high-performance, resource-efficient coding harness.**
 
-7code brings project understanding, knowledge modeling, context management, planning, shell intelligence, execution, checkpointing, verification and memory into a single development environment. It supports interactive and programmatic workflows, concurrent sessions and integration with external development tools.
+7code brings project understanding, knowledge modeling, context management, planning, shell intelligence, execution, checkpointing, verification and memory into a single, fast and lightweight development environment. It supports interactive and programmatic workflows, concurrent sessions and integration with external development tools.
+
+**Performance is a primary goal, not a footnote.** Low start-up latency, low total and marginal memory per concurrent session, responsive control under load, bounded overhead from indexing and services, and low time and resources per verified task. The aim is to match or beat the best open-source harnesses on these measures, with Jcode as the primary reference. Claims are made only from measurements taken under the protocol in the Research document.
 
 7code is a Y7 Labs product that runs independently and integrates with the broader ecosystem.
 
@@ -32,4 +34,3 @@ The documentation describes the product and its design, not an implemented relea
 ## Design principle
 
 Keep the default execution path lightweight. Activate additional capabilities when they improve task outcomes or are required for safety and correctness. Measure their benefit against their cost. Claude Code is a behavioral reference alongside the open-source and other research references documented in `docs/00-Research.md`.
-# 7code
